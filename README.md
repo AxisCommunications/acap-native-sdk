@@ -22,3 +22,4 @@ Please check the following guidelines for ACAP development:
 
 Native ACAP application examples are available on GitHub:
 [acap-native-sdk-examples](https://github.com/AxisCommunications/acap-native-sdk-examples)
+
